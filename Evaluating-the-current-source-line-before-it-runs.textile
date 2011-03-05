@@ -46,5 +46,5 @@ eval: [ "$1" = "recache" ]
 $? is 1
 ```
 
-If you alias eval with a name that ends in ? it will strip off any leading _if_, _until_, _while_, _elsif_, or _return_.
+If you alias eval with a name that ends in ? it will strip off any leading _if_, _case_, _while_, _elif_, or _return_.
 
