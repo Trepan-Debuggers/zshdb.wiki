@@ -1,4 +1,4 @@
-Although the debugger allows one to evaluate arbitrary _zsh_ code, sometime people would just prefer to work inside a zsh shell to see variables, experiment, issue commands (using the currently-set up environment), and even change variables and functions.
+Although the debugger allows one to evaluate arbitrary _zsh_ code using the debugger _eval_ command or the __set autoeval__ mode, sometimes you might prefer to work inside a _zsh_ shell to see variables, experiment, issue commands (using the currently-set up environment), and even change variables and functions.
 
 For this we, the debugger _shell_ command, enters a nested shell session. But before it does this, it saves out variable and function definitions in the current context of the running program. That way, you have access to those. 
 
