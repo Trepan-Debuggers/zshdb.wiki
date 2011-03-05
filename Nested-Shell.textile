@@ -22,7 +22,6 @@ zshdb<2> s
 PARSER="/sbin/apparmor_parser"
 zshdb<3> shell
 zshdb $ typeset -p PROFILES
-typeset -p PROFILES
 typeset PROFILES=/etc/apparmor.d
 zshdb $ PROFILES='Hi, Mom!'
 zshdb $ save_vars PROFILES
