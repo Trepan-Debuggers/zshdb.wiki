@@ -4,6 +4,7 @@ Sorry there's not much here right now.
 
 Here's what we got so far...
 * [[Evaluating the current source line before it runs]]
+* [[Nested Shell]]
 
 Actually, demand for the debugger has been a bit weak, so maybe this is okay. (On the other hand, I suppose there may be this chicken-and-egg thing.)
 
