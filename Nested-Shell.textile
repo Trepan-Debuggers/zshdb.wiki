@@ -33,4 +33,4 @@ typeset PROFILES='Hi, Mom!'
 zshdb<5> 
 ```
 
-Note that inside the nested shell the we have set the prompt has been set to to __zshdb $ __.  
+Note that inside the nested shell the we have set the prompt has been set to: @zshdb $@.
