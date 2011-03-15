@@ -1,0 +1,41 @@
+An often-requested feature is to be able to display code with syntax highlighting.
+
+If you have [[pygments|http://pygments.org/]] , _zshdb_ can be instructed to highlight syntax in a window that supports ANSI terminal commands. 
+
+Here is how to use. 
+
+First, make sure the pygements is installed:
+
+Next, tell the debugger to use syntax highlighting. Do _one_ of these three things:
+
+* add _--highlight_ as a _zshdb_ flag: 
+
+* or use the debugger "set highlight" command:
+
+bc. zshdb<1> set highlight on
+  highlight is on.
+
+***
+
+
+***
+Getting ANSI terminal colors in GNU Emacs 23 requires its own customization. Here is what I have inside my @.emacs@ startup profile 
+
+```scm
+(custom-set-variables
+  ;; custom-set-variables was added by Custom. ...
+ '(ansi-color-for-comint-mode t)
+ '(ansi-color-names-vector ["black" "red" "DarkOliveGreen4" "CadetBlue" "blue" "Purple" "DarkGoldenrod" "ivory4"])
+ '(ansi-term-color-vector [unspecified "black" "red" "DarkOliveGreen4" "CadetBlue" "blue" "Purple" "DarkGoldenrod" "ivory4"])
+   ...)
+```
+
+***
+
+Here is what my terminal colors for a Ruby program look like:
+
+[[Trepan-Highlight.png]]
+
+And my terminal colors for a Ruby 1.92 YARV disassembly:
+
+[[zshdb-term.png]]
