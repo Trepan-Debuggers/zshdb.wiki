@@ -4,7 +4,7 @@ If you have [[pygments|http://pygments.org/]] , _zshdb_ can be instructed to hig
 
 Here is how to use. 
 
-First, make sure the pygements is installed:
+First, make sure the pygments is installed:
 
 Next, tell the debugger to use syntax highlighting. Do _one_ of these three things:
 
