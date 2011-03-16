@@ -32,6 +32,6 @@ Getting ANSI terminal colors in GNU Emacs 23 requires its own customization. Her
 
 ***
 
-Here is what my terminal colors for a Ruby program look like:
+Here is what my terminal colors for a shell program looks like:
 
 [[zshdb-term.png]]
