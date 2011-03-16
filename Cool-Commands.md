@@ -43,7 +43,7 @@ list 5
   9:    #    License published by the Free Software Foundation.
  10:    #
 zshdb<4> 
-``
+```
 
 
 Because of the above potential confustion and because entering commands to be evaluated can be distructive, this mode is turned off by default.  However most non-novice users prefer to set this mode on.
