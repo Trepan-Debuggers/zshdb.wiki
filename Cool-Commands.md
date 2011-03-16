@@ -69,7 +69,6 @@ zshdb<1> set autolist on
 set autolist on
 Auto run of 'list' command is on.
 zshdb<2> s
-s
 (/hanoi.sh:13):
 hanoi () {
 	typeset -i n=$1
@@ -87,7 +86,6 @@ hanoi () {
  16:      typeset -r a=$2
  17:      typeset -r b=$3
 zshdb<3> s
-s
 (/hanoi.sh:30):
 typeset -i max=3
  25:           hanoi $n $c $b $a
@@ -101,7 +99,6 @@ typeset -i max=3
  33:      if [[ -n $2 ]] ; then
  34:          abs_top_builddir=$2
 zshdb<4> s
-s
 (/hanoi.sh:31):
 typeset -i tracing=0
  26:        fi
@@ -140,8 +137,8 @@ zshdb<7> step
  32: => if [[ "$1" = 'trace' ]] ; then
  33:      if [[ -n $2 ]] ; then
 zshdb<9> 
-```
 
+```
 To be continued...
 
 
