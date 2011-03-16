@@ -6,7 +6,7 @@ Here is how to use.
 
 First, make sure the pygments is installed:
 
-Next, tell the debugger to use syntax highlighting. Do _one_ of these three things:
+Next, tell the debugger to use syntax highlighting. Do _one_ of these two things:
 
 * add _--highlight_ as a _zshdb_ flag: 
 
@@ -25,6 +25,7 @@ Getting ANSI terminal colors in GNU Emacs 23 requires its own customization. Her
 (custom-set-variables
   ;; custom-set-variables was added by Custom. ...
  '(ansi-color-for-comint-mode t)
+ '(ansi-color-for-comint-mode-on t)
  '(ansi-color-names-vector ["black" "red" "DarkOliveGreen4" "CadetBlue" "blue" "Purple" "DarkGoldenrod" "ivory4"])
  '(ansi-term-color-vector [unspecified "black" "red" "DarkOliveGreen4" "CadetBlue" "blue" "Purple" "DarkGoldenrod" "ivory4"])
    ...)

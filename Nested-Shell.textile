@@ -8,9 +8,9 @@ Here is an example session
 
 ```bash
 zshdb /etc/init.d/apparmor status
-zshdb debugger, release 0.07.dev
+zshdb debugger, release 0.07
 
-Copyright 2008, 2009, 2010 Rocky Bernstein
+Copyright 2008, 2009, 2010,2011 Rocky Bernstein
 ...
 (/etc/init.d/apparmor:35):
 . /etc/apparmor/functions
