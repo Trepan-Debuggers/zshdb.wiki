@@ -11,7 +11,7 @@ The debugger has a mode where anything you type into the debugger that recognize
 
 When this mode is set, if what you type is erroneous the corresponding zsh error message is displayed and this sometime might be confusing if what you thought you typed was a debugger command rather than a zsh command. 
 
-```console
+```bash
 $ zshdb /etc/init.d/apparmor status
 Copyright 2008, 2009, 2010, 2011 Rocky Bernstein
 This is free software, covered by the GNU General Public License, and you are
@@ -51,9 +51,9 @@ Because of the above potential confustion and because entering commands to be ev
 
 Normally only the source code line to be displayed is listed in stopping in the debugger. However it is possible to automatically list more context automatically on each stop. For this use `set autoeval`. 
 
-Here is a sample session
+Here is a sample session:
 
-```console
+```bash
 $ zshdb hanoi.sh 
 zshdb hanoi.sh 
 zsh debugger, zshdb, release 0.07
@@ -117,7 +117,7 @@ typeset -i tracing=0
 
 If you want to change the number of context lines use `set listsize`:
 
-```console
+```bash
 zshdb<5> set listsize 4
 zshdb<6> step
 (/hanoi.sh:32):
