@@ -25,7 +25,6 @@ Getting ANSI terminal colors in GNU Emacs 23 requires its own customization. Her
 (ansi-color-for-comint-mode-on)
 (custom-set-variables
   ;; custom-set-variables was added by Custom. ...
- '(ansi-color-for-comint-mode-on t)
  '(ansi-color-names-vector ["black" "red" "DarkOliveGreen4" "CadetBlue" "blue" "Purple" "DarkGoldenrod" "ivory4"])
  '(ansi-term-color-vector [unspecified "black" "red" "DarkOliveGreen4" "CadetBlue" "blue" "Purple" "DarkGoldenrod" "ivory4"])
    ...)
