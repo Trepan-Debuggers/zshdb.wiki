@@ -17,8 +17,6 @@ bc. zshdb<1> set highlight on
 
 ***
 
-
-***
 Getting ANSI terminal colors in GNU Emacs 23 requires its own customization. Here is what I have inside my @.emacs@ startup profile 
 
 ```scm
