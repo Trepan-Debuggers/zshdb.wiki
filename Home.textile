@@ -1,7 +1,5 @@
 Welcome to the zshdb wiki!
 
-Sorry there's not much here right now. 
-
 Here's what we got so far...
 * [[Evaluating the current source line before it runs]]
 * [[Nested Shell]]
