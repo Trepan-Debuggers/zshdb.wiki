@@ -33,7 +33,6 @@ done with *zsh* support.
   *  debug
   *  file
   *  handle
-  *  history
   *  pwd
   *  signal
   *  tty
