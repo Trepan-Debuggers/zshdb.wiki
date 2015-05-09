@@ -50,7 +50,7 @@ Because of the above potential confustion and because entering commands to be ev
 
 ## Auto list
 
-Normally only the source code line to be displayed is listed in stopping in the debugger. However it is possible to automatically list more context automatically on each stop. For this use `set autoeval`. 
+Normally only the source code line to be displayed is listed in stopping in the debugger. However it is possible to automatically list more context automatically on each stop. For this use `set autolist`. 
 
 Here is a sample session:
 
