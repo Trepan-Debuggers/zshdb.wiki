@@ -1,6 +1,7 @@
 Welcome to the zshdb wiki!
 
 Here's what we got so far...
+* [[Installation]]
 * [[Evaluating the current source line before it runs]]
 * [[Nested Shell]]
 * [[Terminal Colors]]
