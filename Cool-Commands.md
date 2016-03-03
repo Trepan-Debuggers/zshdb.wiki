@@ -21,17 +21,13 @@ welcome to change it and/or distribute copies of it under certain conditions.
 (/etc/init.d/apparmor:35):
 . /etc/apparmor/functions
 zshdb<1> lis 5
-lis 5
 ** Undefined command "lis". Try "help".
 zshdb<1> set autoeval on
-set autoeval on
 Evaluate unrecognized commands is on.
 zshdb<2> lis 5
-lis 5
 /tmp/zshdb_eval_1713:2: command not found: lis
 $? is 127
 zshdb<3> list 5
-list 5
   1:    #!/bin/sh
   2:    # ----------------------------------------------------------------------
   3:    #    Copyright (c) 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007
@@ -46,7 +42,7 @@ zshdb<4>
 ```
 
 
-Because of the above potential confustion and because entering commands to be evaluated can be distructive, this mode is turned off by default.  However most non-novice users prefer to set this mode on.
+Because of the above potential confusion and because entering commands to be evaluated can be destructive, this mode is turned off by default.  However most non-novice users prefer to set this mode on.
 
 ## Auto list
 
@@ -66,7 +62,6 @@ welcome to change it and/or distribute copies of it under certain conditions.
 (/hanoi.sh:6):
 init () { if (( $tracing )) then _Dbg_set_linetrace=1 fi }
 zshdb<1> set autolist on
-set autolist on
 Auto run of 'list' command is on.
 zshdb<2> s
 (/hanoi.sh:13):
