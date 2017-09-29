@@ -1,4 +1,13 @@
-# From git 
+<!-- markdown-toc start - Don't edit this section. Run M-x markdown-toc-refresh-toc -->
+**Table of Contents**
+
+- [From git](#from-git)
+- [Debian/Ubuntu](#debianubuntu)
+- [MacOSX](#macosx)
+
+<!-- markdown-toc end -->
+
+# From git
 
 To install from git:
 
@@ -50,7 +59,7 @@ and uninstall with:
 
 See INSTALL for generic configure installation instructions.
 
-# Debian
+# Debian/Ubuntu
 
 On Debian systems, and derivatives, zshdb can be installed by running:
 
@@ -62,4 +71,10 @@ The latest version may not yet be included in the archives. If you are running
 a stable version of Debian or a derivative, you may need to install zshdb from
 the backports repository for your version to get a recent version installed.
 
+# MacOSX
 
+On OSX systems, you can install from Homebrew
+
+```console
+    brew install zshdb
+```
