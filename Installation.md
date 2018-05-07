@@ -73,8 +73,10 @@ the backports repository for your version to get a recent version installed.
 
 # MacOSX
 
-On OSX systems, you can install from Homebrew
+On OSX systems, you can install from MacPorts or Homebrew:
 
 ```console
+    sudo port install zshdb
+# OR
     brew install zshdb
 ```
