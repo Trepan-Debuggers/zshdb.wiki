@@ -78,5 +78,5 @@ On OSX systems, you can install from MacPorts or Homebrew:
 ```console
     sudo port install zshdb
 # OR
-    brew install zshdb
+    brew install ---with-pcre zshdb  # note the --with-pcre option
 ```
