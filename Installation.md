@@ -2,6 +2,7 @@
 **Table of Contents**
 
 - [From git](#from-git)
+- [Arch](#arch)
 - [Debian/Ubuntu](#debianubuntu)
 - [MacOSX](#macosx)
 
@@ -17,7 +18,7 @@ To install from git:
     ./autogen.sh  # Add configure options. See ./configure --help
 ```
 
-If you've got a suitable zsh installed, then
+If a suitable zsh is already installed, then
 
 ```console
     make && make test
@@ -26,7 +27,7 @@ If you've got a suitable zsh installed, then
 To try on a real program such as perhaps `/etc/zsh/zshrc`:
 
 ```shell
-    ./zshdb /etc/zsh/zshrc # substitute .../zshrc with your favorite zsh script
+    ./zshdb /etc/zsh/zshrc # substitute .../zshrc with any other zsh script
 ```
 
 To modify source code to call the debugger inside the program:
@@ -45,19 +46,31 @@ source code directory *zshdb* or from the directory `dbg-trace.sh` gets
 installed directory. The "source" command needs to be done only once
 somewhere in the code prior to using `_Dbg_debugger`.
 
-If you are happy and `make test` above worked, install via:
+If the result is satisfactory and `make test` above has worked, install via:
 
 ```console
     sudo make install
 ```
 
-and uninstall with:
+and to uninstall, use:
 
 ```console
     sudo make uninstall # ;-)
 ```
 
 See INSTALL for generic configure installation instructions.
+
+# Arch
+
+On Arch systems, and derivatives, zshdb can be installed by running:
+
+```console
+   sudo pacman -Syu zshdb
+```
+
+On arch-based distros it is very important to include the `yu` flag when
+installing a package to make sure pacman will updates its database and install
+the latest package version of zshdb.
 
 # Debian/Ubuntu
 
@@ -67,13 +80,13 @@ On Debian systems, and derivatives, zshdb can be installed by running:
     sudo apt-get install zshdb
 ```
 
-The latest version may not yet be included in the archives. If you are running
-a stable version of Debian or a derivative, you may need to install zshdb from
-the backports repository for your version to get a recent version installed.
+The latest version may not yet be included in the archives of a *stable* version
+of Debian or its derivative, so it may be necessary to install zshdb from the
+backports repository.
 
 # MacOSX
 
-On OSX systems, you can install from MacPorts or Homebrew:
+On OSX systems, zshdb can be installed from MacPorts or Homebrew:
 
 ```console
     sudo port install zshdb
