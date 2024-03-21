@@ -15,7 +15,7 @@
 then:
 
 ```console
-   $ export ZSHDB_VERSION='1.1.3'
+   $ export ZSHDB_VERSION='1.1.5'
    $ ./autogen.sh && make && make check
 ```
 
@@ -23,7 +23,7 @@ then:
 
 ```console
   $ git commit -m"Get ready for release $ZSHDB_VERSION" .
-  $ make Changelog
+  $ make ChangeLog
 ```
 
 - Go over ChangeLog and add to `NEWS.md`. Update date of release.
